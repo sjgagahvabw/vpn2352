@@ -77,7 +77,7 @@ ssh root@ваш-сервер-ip
 ### Шаг 4: Установите VPN (одна команда!)
 
 ```bash
-wget https://raw.githubusercontent.com/YOUR_USERNAME/anti-tspu-vpn/main/install.sh && chmod +x install.sh && ./install.sh
+wget https://raw.githubusercontent.com/sjgagahvabw/anti-tspu-vpn/main/install.sh && chmod +x install.sh && ./install.sh
 ```
 
 **Что нужно будет ввести:**

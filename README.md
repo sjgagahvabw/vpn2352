@@ -49,7 +49,7 @@ russiaspb222.chickenkiller.com
 
 ```bash
 # Скачать скрипт
-wget https://raw.githubusercontent.com/YOUR_USERNAME/anti-tspu-vpn/main/install.sh
+wget https://raw.githubusercontent.com/sjgagahvabw/anti-tspu-vpn/main/install.sh
 
 # Сделать исполняемым
 chmod +x install.sh

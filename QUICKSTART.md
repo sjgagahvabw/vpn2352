@@ -32,7 +32,7 @@
 ssh root@ваш-сервер-ip
 
 # 2. Скачайте и запустите установщик
-wget https://raw.githubusercontent.com/YOUR_USERNAME/anti-tspu-vpn/main/install.sh
+wget https://raw.githubusercontent.com/sjgagahvabw/anti-tspu-vpn/main/install.sh
 chmod +x install.sh
 ./install.sh
 ```
