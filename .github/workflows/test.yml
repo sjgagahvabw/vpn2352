@@ -1,0 +1,42 @@
+name: Test Installation Script
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Test script syntax
+      run: |
+        bash -n install.sh
+        bash -n add-user.sh
+        bash -n remove-user.sh
+        bash -n status.sh
+        bash -n update.sh
+        bash -n deploy.sh
+    
+    - name: Check file permissions
+      run: |
+        test -x install.sh
+        test -x add-user.sh
+        test -x remove-user.sh
+        test -x status.sh
+        test -x update.sh
+        test -x deploy.sh
+    
+    - name: Validate documentation
+      run: |
+        test -f README.md
+        test -f QUICKSTART.md
+        test -f QUICKSTART.ru.md
+        test -f CLIENT_CONFIGS.md
+        test -f ARCHITECTURE.md
+        test -f LICENSE
+        test -f CHANGELOG.md
