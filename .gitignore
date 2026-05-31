@@ -1,0 +1,14 @@
+.DS_Store
+*.log
+*.backup
+*.tmp
+backups/
+.env
+config.txt
+uuid.txt
+private_key.txt
+public_key.txt
+short_id.txt
+*.png
+links.txt
+users/
